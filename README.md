@@ -1,9 +1,10 @@
-[![Tiny RLE bounty](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e?utm_source=github&utm_medium=badge&utm_campaign=bounty&ref=cgq1ed20)
-[![Rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/fengzhengshi-max/tinyrle-d11/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/leaderboard?utm_source=github&utm_medium=badge&utm_campaign=leaderboard&ref=cgq1ed20)
-[![Reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/fengzhengshi-max/tinyrle-d11/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/leaderboard?utm_source=github&utm_medium=badge&utm_campaign=leaderboard&ref=cgq1ed20)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
+[![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/fengzhengshi-max/tinyrle-d11/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
+[![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/fengzhengshi-max/tinyrle-d11/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
 
-# tinyrle-d11
+# Tiny RLE
 
-A tiny Node.js 22 run-length encoder for make.fun's Tiny RLE bounty. `main.ts` reads one test case from `/input/<id>.in` and writes its run-length encoding to `/output/<id>.out`: each maximal run of equal capitals becomes `<count><char>` (e.g. `AAABBC` → `3A2B1C`). One regex pass per line, no dependencies, no network — the whole program is a few lines, golfed to keep its compressed size as small as possible.
-
-Run: `node main.ts`
+这是为 make.fun「最短 Node 22 run-length 编码」赏金写的参赛作品，`main.ts` 本身就是全部实现。
+它读取 `/input` 里唯一的 `<id>.in`：首行是行数 T，之后每行是一串大写字母。
+每行独立编码，连续相同的字母折叠成「次数+字母」，例如 `AAABBC` 变成 `3A2B1C`，跨行不续算。
+编码结果逐行写到 `/output/<id>.out`；用 Node 22 直接运行 `main.ts` 即可，不需要安装任何依赖。
