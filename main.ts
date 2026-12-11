@@ -1,4 +1,1 @@
-p="/input/",f=require("fs"),[i]=f.readdirSync(p),s=(f.readFileSync(p+i)+"").split`
-`
-f.writeFileSync("/output/"+i.slice(0,-2)+"out",s.splice(1,s[0]).map(l=>l.replace(/(.)\1*/g,m=>m.length+m[0])).join`
-`)
+f=require("fs");[n]=f.readdirSync(p="/input/");a=`${f.readFileSync(p+n)}`.split`\n`;try{f.mkdirSync(q="/output")}catch{}f.writeFileSync(`${q}/${n.slice(0,-2)}out`,a.splice(1,a[0]).join`\n`.replace(/(.)\1*/g,m=>m.length+m[0])+`\n`)
